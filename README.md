@@ -52,6 +52,10 @@ OR
 
 #### Applied AI 
 - [Petar Petrov — Eilla - AI Deployment Firms - November 2026](https://aideploymentfirms.com?utm_source=awesome-ai-market-maps)
+- [Dima Khanarin — Codos - AI Transformation Market Map v2 - November 2026](https://dealroom.co/api/marketmap-render?slug=ai-transformation-market-map-v2-2026&theme=light&utm_source=awesome-ai-market-maps)
+
+#### AI Rollups
+- [Keith Salins - Market map: 33 AI-native rollups across 14 industries - November 2026](https://x.com/keithsalins_/status/2123013552038707409?utm_source=awesome-ai-market-maps)
 
 #### Biopharma AI
 - [Elicit - AI for Pharma - November 2026](https://elicit.com/ai-for-pharma?utm_source=awesome-ai-market-maps)
@@ -61,6 +65,9 @@ OR
 
 #### AI Data
 - [AI Circle - AI Circle Human Data Landscape - November 2026](https://www.ai-circle.org/ai-circle-human-data-landscape?utm_source=awesome-ai-market-maps)
+
+#### European AI
+- [Cécile Pellerin — XAnge - AI x Industry in Europe: Market Map 2026 - November 2026](https://www.xange.vc/knowledge-hub/ai-x-industry-in-europe?utm_source=awesome-ai-market-maps)
 
 #### Enterprise AI 
 - [Tim Tully & Joff Redfern & Deedy Das & Derek Xiao — Menlo Ventures - State of Enterprise AI - November 2026](https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/?utm_source=awesome-ai-market-maps)
