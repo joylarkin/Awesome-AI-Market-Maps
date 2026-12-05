@@ -48,6 +48,12 @@ OR
 ---
 ## AI Market Maps - Q4 2026
 
+### December 2026
+
+*No December market maps yet. Check back soon.*
+
+
+***
 ### November 2026
 
 #### Applied AI 
