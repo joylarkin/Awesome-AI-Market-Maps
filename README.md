@@ -50,7 +50,8 @@ OR
 
 ### December 2026
 
-*No December market maps yet. Check back soon.*
+#### European AI
+- [Ivan Landabaso - 18 European AI labs that raised funding in 2026 - December 2026](https://lnkd.in/p/gQpe6QSw?utm_source=awesome-ai-market-maps)
 
 
 ***
