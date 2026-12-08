@@ -543,6 +543,7 @@ OR
 
 #### AI Ecosystem
 - [MapCo - AI Ecosystem Intelligence - February 2026](https://www.mapco.ai/directory.html?instance=aiagents?utm_source=awesome-ai-market-maps)
+- [FalcoScan](https://falcoscan.com) - Find and compare 7,000+ AI tools across 29 markets, with an AI Graveyard of shut-down products.
 
 #### EdTech
 - [Sarah Morin & Ben Kornell & Alex Sarlin & Jen Lapaz — EdTech Insiders - Out Now: The Updated Edtech Insiders K-12 Generative AI Market Maps - February 2026](https://edtechinsiders.substack.com/p/out-now-the-updated-edtech-insiders?utm_source=awesome-ai-market-maps)
