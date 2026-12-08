@@ -53,13 +53,23 @@ OR
 #### European AI
 - [Ivan Landabaso - 18 European AI labs that raised funding in 2026 - December 2026](https://lnkd.in/p/gQpe6QSw?utm_source=awesome-ai-market-maps)
 
+#### Everything Else
+- [Haris Ahmad - 2027 will be year of AI wrappers shutting down - December 2026](https://x.com/harisahmad59/status/2130129720390107164?utm_source=awesome-ai-market-maps)
+
 
 ***
 ### November 2026
 
+
+#### AI Labs
+- [The Market Maps - Foundation Models & AI Labs Market Map 2026 - November 2026](https://themarketmaps.com/maps/ai-labs?utm_source=awesome-ai-market-maps)
+
 #### Applied AI 
 - [Petar Petrov — Eilla - AI Deployment Firms - November 2026](https://aideploymentfirms.com?utm_source=awesome-ai-market-maps)
 - [Dima Khanarin — Codos - AI Transformation Market Map v2 - November 2026](https://dealroom.co/api/marketmap-render?slug=ai-transformation-market-map-v2-2026&theme=light&utm_source=awesome-ai-market-maps)
+
+#### AI Compute
+- [The Market Maps - AI Infrastructure Market Map 2026 - November 2026](https://themarketmaps.com/maps/ai-infrastructure?utm_source=awesome-ai-market-maps)
 
 #### AI Rollups
 - [Keith Salins - Market map: 33 AI-native rollups across 14 industries - November 2026](https://x.com/keithsalins_/status/2123013552038707409?utm_source=awesome-ai-market-maps)
