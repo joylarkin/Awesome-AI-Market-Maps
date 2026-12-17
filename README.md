@@ -50,6 +50,10 @@ OR
 
 ### December 2026
 
+
+#### Construction AI
+- [Ted Vinnitchouk — ​​​White Star Capital - Construction & Trades AI Market Map - December 2026](https://marketmaps.whitestarcapital.com/construction?utm_source=awesome-ai-market-maps)
+
 #### European AI
 - [Ivan Landabaso - 18 European AI labs that raised funding in 2026 - December 2026](https://lnkd.in/p/gQpe6QSw?utm_source=awesome-ai-market-maps)
 
@@ -103,6 +107,9 @@ OR
 #### Physical AI
 - [Will Howard Davies - The 2026 Physical AI Market Map - November 2026](https://lnkd.in/p/gnJpnz5m?utm_source=awesome-ai-market-maps)
 
+#### AI Transformation
+- [Dima Khanarin - AI Transformation Market Map v2 - November 2026](https://dealroom.co/market-maps/ai-transformation-market-map-v2-2026/?utm_source=awesome-ai-market-maps)
+
 #### Top AI 
 - [Bessemer Venture Partners + Newcomer - The AI 100 - November 2026](https://ai100.newcomer.co/?utm_source=awesome-ai-market-maps)
 - [Leonis Capital - The 2026 Leonis AI 100 - November 2026](https://www.leoniscap.com/research/the-2026-leonis-ai-100?utm_source=awesome-ai-market-maps)
@@ -115,6 +122,7 @@ OR
 ### October 2026
 
 #### AI Agents
+- [Kayla Phillips — Hivemind Capital - Agentic Commerce, 18 Months In: Where The Market Stands Today, Who Is Positioned To Win, And Where Value Is Forming - October 2026](https://www.hivemind.capital/content/agentic-commerce-18-months-in-where-the-market-stands-today-who-is-positioned-to-win-and-where-value-is-forming?utm_source=awesome-ai-market-maps)
 - [Jay Zhao & LJW & Jenny Xiao — Leonis Capital - The Agent Land Grab - October 2026](https://leonisnewsletter.substack.com/p/the-agent-land-grab?utm_source=awesome-ai-market-maps)
 - [Supplify - The Agentic AI Supply Chain Tech Map 2026 - October 2026](https://getsupplify.com/supply-chain-map/?utm_source=awesome-ai-market-maps)
 - [MightyBot - AI Agents Market Map 2026: Every Category Mapped - October 2026](https://mightybot.ai/blog/ai-automation-agents-market-maps-gone-wild/?utm_source=awesome-ai-market-maps)
