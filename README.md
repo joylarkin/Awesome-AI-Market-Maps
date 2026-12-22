@@ -540,7 +540,6 @@ OR
 - [Jeremy Levine & Alex Ferrara & Talia Goldberg & David Cowan & Alexandra Sukin & Bhavik Nagda & Jason Scheller — Bessemer Venture Partners - 50 startups transforming industries with physical AI - March 2026](https://www.bvp.com/atlas/50-startups-transforming-industries-with-physical-ai?utm_source=awesome-ai-market-maps)
 
 #### Robotics 
-- [Jeremy Levine & Alex Ferrara & Talia Goldberg & David Cowan & Alexandra Sukin & Bhavik Nagda & Jason Scheller — Bessemer Venture Partners - 50 startups transforming industries with physical AI - March 2026](https://www.bvp.com/atlas/50-startups-transforming-industries-with-physical-ai?utm_source=awesome-ai-market-maps)
 - [Jan Olsson — Extantia - European Robotics Market Map - March 2026](https://x.com/_jan_olsson_/status/2029484759408070696?utm_source=awesome-ai-market-maps)
 - [Petri Rajahalme & Sointu Karjalainen & Dave Haynes & David Ripert — FOV Ventures - FOV Robotics Market Map 2026: A Guide to the European Landscape - March 2026](https://viewpoints.fov.ventures/p/fov-robotics-market-map-2026?utm_source=awesome-ai-market-maps)
 
