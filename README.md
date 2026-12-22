@@ -81,7 +81,7 @@ OR
 
 #### Applied AI 
 - [Petar Petrov — Eilla - AI Deployment Firms - November 2026](https://aideploymentfirms.com?utm_source=awesome-ai-market-maps)
-- [Dima Khanarin — Codos - AI Transformation Market Map v2 - November 2026](https://dealroom.co/api/marketmap-render?slug=ai-transformation-market-map-v2-2026&theme=light&utm_source=awesome-ai-market-maps)
+- [Dima Khanarin — Codos - AI Transformation Market Map v2 - November 2026](https://dealroom.co/market-maps/ai-transformation-market-map-v2-2026/?utm_source=awesome-ai-market-maps)
 
 #### AI Compute
 - [The Market Maps - AI Infrastructure Market Map 2026 - November 2026](https://themarketmaps.com/maps/ai-infrastructure?utm_source=awesome-ai-market-maps)
@@ -122,9 +122,6 @@ OR
 
 #### Synthetic Research AI
 - [Cathy Gao & Jasmine Yang & Sara Thomas — Sapphire Ventures - We’re Living in a Simulation. Just Not the One You Think - November 2026](https://sapphireventures.com/blog/synthetic-research-ai-simulation/?utm_source=awesome-ai-market-maps)
-
-#### AI Transformation
-- [Dima Khanarin - AI Transformation Market Map v2 - November 2026](https://dealroom.co/market-maps/ai-transformation-market-map-v2-2026/?utm_source=awesome-ai-market-maps)
 
 #### Top AI 
 - [Bessemer Venture Partners + Newcomer - The AI 100 - November 2026](https://ai100.newcomer.co/?utm_source=awesome-ai-market-maps)
@@ -750,7 +747,6 @@ OR
 
 #### AI Security
 - [Venky Ganesan & Rama Sekhar & Sam Borja — Menlo Ventures - Rethinking Security for the Age of Autonomy - November 2025](https://menlovc.com/perspective/agents-for-security-and-the-opportunity-to-disrupt-securitys-giants/?utm_source=awesome-ai-market-maps)
-- [Techoperators Venture Capital - Cybersecurity + AI Startup Landscape - November 2025](https://www.techoperators.com/landscape?utm_source=awesome-ai-market-maps)
 - [Kalaari Capital - AI in Cybersecurity - November 2025](https://www.linkedin.com/posts/kalaari-capital_ai-technology-cybersecurity-activity-7396139320069386240-6csu?utm_source=awesome-ai-market-maps)
 - [Aleix Pérez and Criteria Venture Tech - Auto-Remediation market map: The Next Frontier in AppSec - November 2025](https://cyberflow.substack.com/p/auto-remediation-market-map-the-next?utm_source=awesome-ai-market-maps)
   
