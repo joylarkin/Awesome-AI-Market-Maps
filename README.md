@@ -144,6 +144,7 @@ OR
 
 #### Physical AI
 - [Will Howard Davies - The 2026 Physical AI Market Map - November 2026](https://lnkd.in/p/gnJpnz5m?utm_source=awesome-ai-market-maps)
+- [Global Robot Index - Robotics Atlas: Robot Makers by Country and City - November 2026](https://globalrobotindex.com/en/atlas?utm_source=awesome-ai-market-maps&utm_medium=referral&utm_campaign=robot_resources&utm_content=atlas)
 
 #### Synthetic Research AI
 - [Cathy Gao & Jasmine Yang & Sara Thomas — Sapphire Ventures - We’re Living in a Simulation. Just Not the One You Think - November 2026](https://sapphireventures.com/blog/synthetic-research-ai-simulation/?utm_source=awesome-ai-market-maps)
