@@ -51,6 +51,9 @@ OR
 ### December 2026
 
 
+#### AI Agents
+- [Agent Industry - AI agent funding in 2025 vs. 2026 - December 2026](https://agentindustry.info/analytics/agent-investment/?utm_source=awesome-ai-market-maps)
+
 #### Construction AI
 - [Ted Vinnitchouk — ​​​White Star Capital - Construction & Trades AI Market Map - December 2026](https://marketmaps.whitestarcapital.com/construction?utm_source=awesome-ai-market-maps)
 
