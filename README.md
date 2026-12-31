@@ -69,6 +69,9 @@ OR
 #### AI Compliance
 - [Andrew Gray — Millennia Capital - AI in Compliance Technology Market Map - December 2026](https://www.linkedin.com/posts/andrewluohaogray_regtech-compliance-agenticai-share-7538257852079951872--mmY/?utm_source=awesome-ai-market-maps)
 
+#### AI Compute
+- [Jonathan Healy — Equal Ventures - Are Neo-Developers the Answer? Mapping out the Distributed Compute Landscape - December 2026](https://newsletter.equal.vc/p/are-neo-developers-the-answer?utm_source=awesome-ai-market-maps)
+
 #### AI Marketing
 - [Shiv Singh — Savvy Matters - Marketing Atlas: Your guide to AI in marketing - December 2026](https://beingsavvy.substack.com/p/marketing-atlas-your-guide-to-ai?utm_source=awesome-ai-market-maps)
 
@@ -77,6 +80,7 @@ OR
 
 #### Legal AI
 - [Harshith Viswanath - The LegalTech Playbook: Inside Y Combinator’s LegalTech Portfolio - December 2026](https://harshithviswanath.substack.com/p/the-legaltech-playbook-inside-y-combinators?utm_source=awesome-ai-market-maps)
+- [The Market Maps - Legal AI Market Map 2026 - December 2026](https://themarketmaps.com/maps/legal-ai?utm_source=awesome-ai-market-maps)
 
 #### Quantum
 - [Gowri Shankar Nagarajan — Indian Early Stage VC - Quantum Landscape in India - December 2026](https://indianearlystagevc.substack.com/p/marketmapmondays-99-quantum-landscape?utm_source=awesome-ai-market-maps)
@@ -84,6 +88,10 @@ OR
 #### Robotics
 - [Emily Walsh & Willing Li & Ferris Symoom — Georgian - The Near-Term Vertical Robotics Opportunity - December 2026](https://georgian.io/insights/vertical-robotics?utm_source=awesome-ai-market-maps)
 - [Baran Atmanoglu - Robotics at the end of 2026: the year it moved at the speed of AI - December 2026](https://www.baranatmanoglu.com/pieces/robotics-at-the-end-of-2026?utm_source=awesome-ai-market-maps)
+
+#### Voice AI
+- [Tarush Agarwal — Cekura - Voice AI in Real Estate - December 2026](https://x.com/tarush_agarwal_/status/2131444720660623585?utm_source=awesome-ai-market-maps)
+- [Ryan Bishop — Bluejay - Voice AI in Healthcare - December 2026](https://x.com/ryan_bishop_blu/status/2131080910175146226?utm_source=awesome-ai-market-maps)
 
 #### Everything Else
 - [Battery Ventures - State of AI 2026 - December 2026](https://www.battery.com/blog/state-of-ai-2026/?utm_source=awesome-ai-market-maps)
@@ -98,6 +106,8 @@ OR
 #### AI Agents
 - [Olivia Moore & Justine Moore — a16z - Welcome to the B2A Economy - November 2026](https://a16z.com/welcome-to-the-b2a-economy/?utm_source=awesome-ai-market-maps)
 - [Eze Vidra — VC Cafe - The Israeli AI Agents Landscape - November 2026](https://www.vccafe.com/the-israeli-ai-agents-landscape/?utm_source=awesome-ai-market-maps)
+- [David Pawlan — Assistant Benchmark - The AI Agent Market Map: 345 Products to Know - November 2026](https://assistantbenchmark.com/articles/the-ai-agent-market-map?utm_source=awesome-ai-market-maps)
+- [Alan Lin — 8020brief - 93 startups building to advance agentic commerce - November 2026](https://8020brief.com/agentic-commerce-map/?utm_source=awesome-ai-market-maps)
 
 #### AI Labs
 - [The Market Maps - Foundation Models & AI Labs Market Map 2026 - November 2026](https://themarketmaps.com/maps/ai-labs?utm_source=awesome-ai-market-maps)
@@ -108,6 +118,7 @@ OR
 
 #### AI Compute
 - [The Market Maps - AI Infrastructure Market Map 2026 - November 2026](https://themarketmaps.com/maps/ai-infrastructure?utm_source=awesome-ai-market-maps)
+- [Eze Vidra — VC Cafe - Israel's AI Infrastructure Stack - November 2026](https://www.vccafe.com/israels-ai-infrastructure-stack/?utm_source=awesome-ai-market-maps)
 
 #### AI Rollups
 - [Keith Salins - Market map: 33 AI-native rollups across 14 industries - November 2026](https://x.com/keithsalins_/status/2123013552038707409?utm_source=awesome-ai-market-maps)
@@ -410,6 +421,7 @@ OR
 - [Maha Malik & Mira Amin & Kent Bennett & Charles Birnbaum — Bessemer Venture Partners - Agentic commerce: The rise of the delegated buyer - May 2026](https://www.bvp.com/atlas/agentic-commerce-the-rise-of-the-delegated-buyer?utm_source=awesome-ai-market-maps)  
 - [Chuk Okpalugo - Agentic Finance Is More Than AI That Can Pay - May 2026](https://www.linkedin.com/pulse/agentic-finance-more-than-ai-can-pay-chuk-okpalugo-bo6bc/?utm_source=awesome-ai-market-maps)
 - [Riccardo Arvizzigno - Agentic Commerce in 2026 - May 2026](https://onworkingmodels.substack.com/p/agentic-commerce-in-2026?utm_source=awesome-ai-market-maps)
+- [Synaptic - Shop Talk: Agentic Commerce - May 2026](https://synaptic.com/resources/market-overviews/shop-talk-agentic-commerce?utm_source=awesome-ai-market-maps)
 
 #### AI Automation
 - [Shawn Carolan & Ryan Hand — Menlo Ventures - LLM-Enhanced Messaging: The Rise of Agentic Inboxes - May 2026](https://menlovc.com/perspective/llm-enhanced-messaging-the-rise-of-agentic-inboxes/?utm_source=awesome-ai-market-maps)
@@ -563,6 +575,9 @@ OR
 #### Legal AI
 - [Legaltech Hub - LTH AI Agents in Legal Map: March 2026 - March 2026](https://www.legaltechnologyhub.com/contents/lth-ai-agents-in-legal-map-march-2026/?utm_source=awesome-ai-market-maps)
 - [The LegalTech Fund - Early Stage Transactional Market Map - March 2026](https://www.legaltech.com/transactional-market-map)
+
+#### AI Marketing
+- [Joe Chernov & Bill Binch — Battery Ventures - The AI-Forward GTM Tech Stack - March 2026](https://www.battery.com/blog/the-ai-forward-gtm-tech-stack?utm_source=awesome-ai-market-maps)
 
 #### AI Market
 - [Logan Bartlett & Adil Bhatia & Lydia Day — Redpoint Ventures - Reflections on the State of the Software and AI Market - March 2026](https://www.redpoint.com/reports/2026-market-update/)
