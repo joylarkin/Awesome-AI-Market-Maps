@@ -78,6 +78,9 @@ OR
 #### AI Security
 - [Sean Sosnowski — Software Analyst Cyber Research - Agentic Exposure Management: The Changing Economics of Cyber Offense and Defense - December 2026](https://softwareanalyst.substack.com/p/agentic-exposure-management-the-changing?utm_source=awesome-ai-market-maps)
 
+#### Healthcare AI
+- [AlbionVC - European HealthTech Market Map 2026 - December 2026](https://albion.vc/spotlight/deep-dives/european-healthtech-market-map-2026/?utm_source=awesome-ai-market-maps)
+
 #### Legal AI
 - [Harshith Viswanath - The LegalTech Playbook: Inside Y Combinator’s LegalTech Portfolio - December 2026](https://harshithviswanath.substack.com/p/the-legaltech-playbook-inside-y-combinators?utm_source=awesome-ai-market-maps)
 - [The Market Maps - Legal AI Market Map 2026 - December 2026](https://themarketmaps.com/maps/legal-ai?utm_source=awesome-ai-market-maps)
