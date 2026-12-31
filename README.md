@@ -67,7 +67,7 @@ OR
 - [Gowri Shankar Nagarajan — Indian Early Stage VC - AI Native Services - December 2026](https://indianearlystagevc.substack.com/p/marketmapmondays-100-ai-native-services?utm_source=awesome-ai-market-maps)
 
 #### AI Compliance
-- [Andrew Gray — Millennia - AI in Compliance Technology Market Map - December 2026](https://www.linkedin.com/posts/andrewluohaogray_regtech-compliance-agenticai-share-7538257852079951872--mmY/?utm_source=awesome-ai-market-maps)
+- [Andrew Gray — Millennia Capital - AI in Compliance Technology Market Map - December 2026](https://www.linkedin.com/posts/andrewluohaogray_regtech-compliance-agenticai-share-7538257852079951872--mmY/?utm_source=awesome-ai-market-maps)
 
 #### AI Marketing
 - [Shiv Singh — Savvy Matters - Marketing Atlas: Your guide to AI in marketing - December 2026](https://beingsavvy.substack.com/p/marketing-atlas-your-guide-to-ai?utm_source=awesome-ai-market-maps)
@@ -89,7 +89,6 @@ OR
 - [Battery Ventures - State of AI 2026 - December 2026](https://www.battery.com/blog/state-of-ai-2026/?utm_source=awesome-ai-market-maps)
 - [OpenRouter - State of AI 2026 - December 2026](https://openrouter.ai/state-of-ai/2026?utm_source=awesome-ai-market-maps)
 - [Haris Ahmad - 2027 will be year of AI wrappers shutting down - December 2026](https://x.com/harisahmad59/status/2130129720390107164?utm_source=awesome-ai-market-maps)
-- [Sapphire Ventures - Our 2027 Outlook: 10 AI Predictions for the Enterprise - December 2026](https://sapphireventures.com/blog/2027-outlook-10-ai-predictions-enterprise/?utm_source=awesome-ai-market-maps)
 
 
 ***
@@ -339,7 +338,7 @@ OR
 - [Dentaiware - Dental AI & Software Market Map - July 2026](https://dentaiware.com/market-map?utm_source=awesome-ai-market-maps)
 
 #### Insurance AI
-- [Milennia Capital - AI in Insurance and Financial Market Map - July 2026](https://www.linkedin.com/posts/andreww-grayy_ai-insurance-insurtech-share-7483537286115287041-kOpk/?utm_source=awesome-ai-market-maps)
+- [Andrew Gray — Millennia Capital - AI in Insurance and Financial Market Map - July 2026](https://www.linkedin.com/posts/andreww-grayy_ai-insurance-insurtech-share-7483537286115287041-kOpk/?utm_source=awesome-ai-market-maps)
 
 #### Physical AI
 - [Jens Peder Kristensen - Physical AI Software Landscape - July 2026](https://www.linkedin.com/posts/jens-peder-kristensen_stop-looking-at-the-robot-bodies-the-share-7478405784897269761-BBnN/?utm_source=awesome-ai-market-maps)
