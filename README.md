@@ -119,6 +119,7 @@ OR
 #### AI Compute
 - [The Market Maps - AI Infrastructure Market Map 2026 - November 2026](https://themarketmaps.com/maps/ai-infrastructure?utm_source=awesome-ai-market-maps)
 - [Eze Vidra — VC Cafe - Israel's AI Infrastructure Stack - November 2026](https://www.vccafe.com/israels-ai-infrastructure-stack/?utm_source=awesome-ai-market-maps)
+- [Siddharth Ramakrishnan & Jonas Ciplickas — Scale Venture Partners - Inference providers have their heads in the clouds - November 2026](https://www.scalevp.com/blog/inference-providers-have-their-head-in-the-clouds?utm_source=awesome-ai-market-maps)
 
 #### AI Rollups
 - [Keith Salins - Market map: 33 AI-native rollups across 14 industries - November 2026](https://x.com/keithsalins_/status/2123013552038707409?utm_source=awesome-ai-market-maps)
@@ -126,9 +127,6 @@ OR
 #### Biopharma AI
 - [Elicit - AI for Pharma - November 2026](https://elicit.com/ai-for-pharma?utm_source=awesome-ai-market-maps)
 - [Gowri Shankar Nagarajan — Indian Early Stage VC - AI x Drug Development in India - November 2026](https://indianearlystagevc.substack.com/p/marketmapmondays-97-ai-x-drug-development?utm_source=awesome-ai-market-maps)
-
-#### AI Compute
-- [Siddharth Ramakrishnan & Jonas Ciplickas — Scale Venture Partners - Inference providers have their heads in the clouds - November 2026](https://www.scalevp.com/blog/inference-providers-have-their-head-in-the-clouds?utm_source=awesome-ai-market-maps)
 
 #### AI Data
 - [AI Circle - AI Circle Human Data Landscape - November 2026](https://www.ai-circle.org/ai-circle-human-data-landscape?utm_source=awesome-ai-market-maps)
